@@ -80,3 +80,20 @@ Kaggle SMS Spam Collection Dataset.
 ## Disclaimer
 
 This project is an educational machine learning demonstration. Predictions are not guaranteed to be correct for every real-world SMS message.
+
+
+## 🚀 Live Demo
+
+Try the deployed SMS Spam Detection application:
+
+**[Launch Spam or Love Letter Detector](https://spam-love-letter-detector.streamlit.app/)**
+
+Test the application by entering an SMS message to determine whether it is SPAM or HAM.
+
+### 📊 Model Performance
+
+- **Selected Model:** LinearSVC
+- **Test Accuracy:** 98.07%
+- **Spam Precision:** 96.64%
+- **Spam Recall:** 87.79%
+- **Spam F1-Score:** 92.00%
